@@ -1,0 +1,6 @@
+{
+  "name": "WAQAS ALL VIDEO DOWNLOADER",
+  "description": "Download Everything. One Place. A multi-platform video and audio downloader with smart queue management, built-in media browser, and PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
